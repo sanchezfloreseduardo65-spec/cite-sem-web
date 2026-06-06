@@ -1,0 +1,9 @@
+# CITE & SEM SRL - Robots.txt
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /css/
+Disallow: /js/
+Disallow: /.htaccess
+
+Sitemap: https://www.citeysem.com/sitemap.xml

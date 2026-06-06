@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+    <rect width="400" height="120" fill="#FDFBF7" rx="8"/>
+    <rect x="10" y="10" width="80" height="80" rx="8" fill="#556B2F"/>
+    <text x="50" y="55" font-family="Calibri, Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">C&S</text>
+    <text x="105" y="45" font-family="Calibri, Arial, sans-serif" font-size="22" font-weight="bold" fill="#556B2F">CITE & SEM SRL</text>
+    <text x="105" y="70" font-family="Calibri, Arial, sans-serif" font-size="12" fill="#666666">Construcci&oacute;n e Infraestructura</text>
+    <text x="105" y="90" font-family="Calibri, Arial, sans-serif" font-size="10" fill="#556B2F">Potos&iacute; - Bolivia</text>
+</svg>

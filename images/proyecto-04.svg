@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+    <rect width="400" height="300" fill="#ddd8d0"/>
+    <rect x="0" y="0" width="400" height="300" fill="rgba(85,107,47,0.06)"/>
+    <rect x="80" y="70" width="240" height="160" rx="4" fill="rgba(85,107,47,0.08)" stroke="rgba(85,107,47,0.15)" stroke-width="1"/>
+    <rect x="80" y="70" width="240" height="30" rx="4" fill="rgba(85,107,47,0.15)"/>
+    <rect x="100" y="120" width="60" height="40" rx="2" fill="rgba(85,107,47,0.1)"/>
+    <rect x="180" y="120" width="120" height="40" rx="2" fill="rgba(85,107,47,0.06)"/>
+    <rect x="100" y="175" width="40" height="30" rx="2" fill="rgba(85,107,47,0.1)"/>
+    <rect x="155" y="175" width="65" height="30" rx="2" fill="rgba(85,107,47,0.06)"/>
+    <text x="200" y="225" font-family="Calibri, Arial, sans-serif" font-size="16" fill="#556B2F" text-anchor="middle" font-weight="bold">Proyecto 04</text>
+    <text x="200" y="245" font-family="Calibri, Arial, sans-serif" font-size="11" fill="#888" text-anchor="middle">Salud / Social</text>
+    <text x="200" y="265" font-family="Calibri, Arial, sans-serif" font-size="10" fill="#aaa" text-anchor="middle">Colocar foto real aqu&iacute;</text>
+</svg>
